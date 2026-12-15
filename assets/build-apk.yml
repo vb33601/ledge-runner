@@ -2,9 +2,12 @@
 # public repos). Every run uploads the APK as a downloadable artifact; a push tagged v* also
 # attaches it to a Release, which gives a plain download link.
 #
-# The APK is a WebView around the static export: `scripts/export-static.mjs` builds the game
-# with relative asset paths, the copy step moves it into the app's assets, Gradle packages it.
+# GitHub only runs workflows that live under .github/workflows/. This copy is a plain file (a
+# push never has to touch the workflow folder); the setup step below puts it where GitHub runs it.
 name: Android APK
+
+# Setup (once per repo, from a clone with the `workflow` scope):
+#   mkdir -p .github/workflows && cp assets/build-apk.yml .github/workflows/apk.yml
 
 on:
   push:
