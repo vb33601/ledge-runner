@@ -1,0 +1,18 @@
+node_modules
+.next
+.env*.local
+next-env.d.ts
+*.tsbuildinfo
+
+# Android build outputs (the export is copied into assets/public by the workflow)
+android/.gradle
+android/build
+android/app/build
+android/local.properties
+android/app/src/main/assets/public
+out
+.static-export-api
+.DS_Store
+# Bot and trace scripts used while tuning the generator; keep the clear check only.
+.debug/
+!.debug/clear.ts

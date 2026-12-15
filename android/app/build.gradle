@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'app.ledgerunner'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'app.ledgerunner'
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+
+    buildTypes {
+        release {
+            // Unsigned release, signed by the workflow with a generated debug keystore when no
+            // signing secret is set, so the artifact installs straight away.
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

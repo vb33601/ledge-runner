@@ -1,0 +1,5 @@
+// The APK is a WebView around the static export in android/app/src/main/assets/public, which
+// scripts/export-static.mjs builds and the GitHub workflow copies in (see .github/workflows/apk.yml).
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
+}

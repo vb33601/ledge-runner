@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The runner mid-jump between two ledges: an ember body over a lit deck and a far deck. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#3A2A16" android:pathData="M22,74 L50,74 L50,82 L22,82 Z" />
+    <path android:fillColor="#E0A24A" android:pathData="M22,72 L50,72 L50,74 L22,74 Z" />
+    <path android:fillColor="#3A2A16" android:pathData="M62,62 L86,62 L86,70 L62,70 Z" />
+    <path android:fillColor="#E0A24A" android:pathData="M62,60 L86,60 L86,62 L62,62 Z" />
+    <path android:fillColor="#F4E3C4" android:pathData="M52,46 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <path android:fillColor="#E0A24A" android:pathData="M46,54 L58,54 L58,68 L46,68 Z" />
+</vector>
