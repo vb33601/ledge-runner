@@ -2,12 +2,13 @@
 # public repos). Every run uploads the APK as a downloadable artifact; a push tagged v* also
 # attaches it to a Release, which gives a plain download link.
 #
-# GitHub only runs workflows that live under .github/workflows/. This copy is a plain file (a
-# push never has to touch the workflow folder); the setup step below puts it where GitHub runs it.
+# GitHub only runs workflows that live under .github/workflows/. This is a plain copy, so a push
+# never has to touch the workflow folder; the setup step below puts it where GitHub runs it.
 name: Android APK
 
-# Setup (once per repo, from a clone with the `workflow` scope):
+# Setup (once per repo, from a clone that is signed in with the `workflow` scope):
 #   mkdir -p .github/workflows && cp assets/build-apk.yml .github/workflows/apk.yml
+#   git add .github && git commit -m "Build the APK" && git push
 
 on:
   push:
